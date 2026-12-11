@@ -1,11 +1,6 @@
 (() => {
   const products = [
-    {id:'soap',name:'صابون الغار',category:'الصابون',image:'assets/images/products/soap.jpg',description:'صابون غار تقليدي بزيت زيتون ٧٦٪، القطعة ١٦٠ جم ومختومة باسم القمة.',features:['٧٦٪ زيت زيتون','القطعة ١٦٠ جم','الكرتونة ٣٠ قطعة']},
-    {id:'laundry',name:'منظفات الملابس',category:'منظفات الملابس',image:'assets/images/products/laundry.svg',description:'منظف غسيل من مصنعنا، بتغليفنا أو بعلامتك.',features:['منظف غسيل','تصنيع بعلامتك','الكميات على واتساب']},
-    {id:'surface',name:'منظفات الأسطح',category:'منظفات الأسطح',image:'assets/images/products/surface.svg',description:'منظف أسطح من مصنعنا، للاستخدام المنزلي أو بعلامتك.',features:['منظف أسطح','تصنيع بعلامتك','الكميات على واتساب']},
-    {id:'kitchen',name:'منظفات المطابخ',category:'منظفات المطابخ',image:'assets/images/products/kitchen.svg',description:'منظف مطابخ من مصنعنا، للاستخدام المنزلي أو بعلامتك.',features:['منظف مطابخ','تصنيع بعلامتك','الكميات على واتساب']},
-    {id:'freshener',name:'المعطرات',category:'المعطرات',image:'assets/images/products/freshener.svg',description:'معطرات من مصنعنا، تقدر تطلبها بعلامتك.',features:['معطرات','تصنيع بعلامتك','اسأل عن الروائح المتاحة على واتساب']},
-    {id:'polish',name:'منتجات التلميع',category:'التلميع',image:'assets/images/products/polish.svg',description:'منتجات تلميع من مصنعنا، بتغليفنا أو بعلامتك.',features:['تلميع','تصنيع بعلامتك','الكميات على واتساب']}
+    {id:'soap',name:'صابون الغار',category:'الصابون',image:'assets/images/products/soap.jpg',description:'صابون غار تقليدي بزيت زيتون ٧٦٪، القطعة ١٦٠ جم ومختومة باسم القمة.',features:['٧٦٪ زيت زيتون','القطعة ١٦٠ جم','الكرتونة ٣٠ قطعة']}
   ];
 
   const grid = document.querySelector('#productGrid');
