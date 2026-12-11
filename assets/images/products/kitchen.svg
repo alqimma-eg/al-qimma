@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" role="img" aria-label="منظفات المطابخ">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2=".35" y2="1">
+      <stop offset="0" stop-color="#FCF8F0"/><stop offset="1" stop-color="#EDE3D0"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx=".5" cy=".42" r=".62">
+      <stop offset="0" stop-color="#B88A2A" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#B88A2A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="440" fill="url(#bg2)"/>
+  <rect width="400" height="440" fill="url(#glow2)"/>
+  <circle cx="200" cy="228" r="122" fill="#FFFFFF" opacity=".38"/>
+  <circle cx="200" cy="228" r="122" fill="none" stroke="#B88A2A" stroke-opacity=".28" stroke-width="1.2"/>
+  <g fill="none" stroke="#7A5A16" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M162 210q0-16 16-16h44q16 0 16 16v120q0 16-16 16h-44q-16 0-16-16z"/>
+    <path d="M182 194v-20h36v20"/>
+    <path d="M174 174h52" stroke-width="6"/>
+    <path d="M174 244h36M174 264h36M174 284h22"/>
+    <path d="M268 148q18 26 18 40a18 18 0 0 1-36 0q0-14 18-40z"/>
+    <path d="M268 190a8 8 0 0 0 8 8" opacity=".55"/>
+  </g>
+  <g stroke="#B88A2A" stroke-width="1.6" stroke-linecap="round" opacity=".85">
+    <path d="M168 388h64"/>
+    <circle cx="200" cy="388" r="3.4" fill="#B88A2A" stroke="none"/>
+  </g>
+</svg>

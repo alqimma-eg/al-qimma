@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" role="img" aria-label="منظفات الملابس">
+  <defs>
+    <linearGradient id="bg0" x1="0" y1="0" x2=".35" y2="1">
+      <stop offset="0" stop-color="#FBF7EE"/><stop offset="1" stop-color="#EDE1CC"/>
+    </linearGradient>
+    <radialGradient id="glow0" cx=".5" cy=".42" r=".62">
+      <stop offset="0" stop-color="#B88A2A" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#B88A2A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="440" fill="url(#bg0)"/>
+  <rect width="400" height="440" fill="url(#glow0)"/>
+  <circle cx="200" cy="228" r="122" fill="#FFFFFF" opacity=".38"/>
+  <circle cx="200" cy="228" r="122" fill="none" stroke="#B88A2A" stroke-opacity=".28" stroke-width="1.2"/>
+  <g fill="none" stroke="#7A5A16" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M150 178q0-20 20-20h60q20 0 20 20v152q0 20-20 20h-60q-20 0-20-20z"/>
+    <path d="M176 158v-18h48v18"/>
+    <path d="M168 140h64" stroke-width="6"/>
+    <path d="M174 232h52M174 252h52M174 272h34"/>
+    <circle cx="140" cy="150" r="7"/><circle cx="262" cy="140" r="5"/><circle cx="126" cy="176" r="4"/>
+  </g>
+  <g stroke="#B88A2A" stroke-width="1.6" stroke-linecap="round" opacity=".85">
+    <path d="M168 388h64"/>
+    <circle cx="200" cy="388" r="3.4" fill="#B88A2A" stroke="none"/>
+  </g>
+</svg>

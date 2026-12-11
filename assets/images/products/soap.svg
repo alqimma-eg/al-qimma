@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1000">
+<rect width="900" height="1000" fill="#f1f1ef"/>
+<path d="M150 720L330 500l115 130 105-145 200 235" fill="none" stroke="#b88a2a" stroke-width="4"/>
+<path d="M210 790h480" stroke="#111" stroke-width="3"/>
+<text x="450" y="860" text-anchor="middle" font-family="Arial" font-size="30" fill="#777">AL QIMMA</text>
+<text x="450" y="905" text-anchor="middle" font-family="Arial" font-size="18" fill="#aaa">IMAGE PLACEHOLDER</text>
+</svg>
