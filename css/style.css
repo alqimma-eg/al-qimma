@@ -280,3 +280,11 @@ button{cursor:pointer}
 }
 
 .footer-hours{display:block;margin-top:8px;color:#c9a24a;font-size:.95rem;letter-spacing:.2px}
+
+/* real brand logo */
+.brand-logo{height:48px;width:auto;display:block}
+.brand .brand-en{display:inline-block}
+.site-header .brand-en{color:var(--gold-light)}
+.site-header.scrolled .brand-en{color:var(--gold-dark)}
+.footer-logo{height:118px;width:auto;display:block}
+@media (max-width:768px){.brand-logo{height:40px}.footer-logo{height:96px}}
