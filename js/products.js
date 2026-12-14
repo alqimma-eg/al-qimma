@@ -1,6 +1,6 @@
 (() => {
   const products = [
-    {id:'soap',name:'صابون الغار',category:'الصابون',image:'assets/images/products/soap.jpg',description:'صابون غار تقليدي بزيت زيتون ٧٦٪، القطعة ١٦٠ جم ومختومة باسم القمة.',features:['٧٦٪ زيت زيتون','القطعة ١٦٠ جم','الكرتونة ٣٠ قطعة']}
+    {id:'soap',name:'صابونة القمة',category:'الصابون',image:'assets/images/products/soap.jpg',description:'صابون من زيت بيور شفاف درجة أولى، بدون إضافات، ومختوم باسم القمة.',features:['زيت بيور شفاف درجة أولى','بدون إضافات','الكرتونة ٣٠ قطعة']}
   ];
 
   const grid = document.querySelector('#productGrid');
